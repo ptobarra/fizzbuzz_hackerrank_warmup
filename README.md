@@ -64,9 +64,15 @@ The solution is implemented in Python and can be found in [FizzBuzz.py](FizzBuzz
 
 ### Usage
 
+Run with Python:
+
 ```bash
 python FizzBuzz.py
 ```
+
+Or use the provided shell script:
+
+./fizzbuzz.sh
 
 When prompted, enter a positive natural number to see the FizzBuzz sequence up to that number.
 
